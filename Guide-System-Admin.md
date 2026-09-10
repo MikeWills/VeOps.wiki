@@ -35,11 +35,13 @@ This is server work, not app work. It lives in the repository, not here.
 | A release is broken | [roll-back-a-release.md](https://github.com/MikeWills/VeOps/blob/main/docs/runbooks/roll-back-a-release.md) |
 | Fresh box, or somebody self-hosting | [stand-up-a-new-server.md](https://github.com/MikeWills/VeOps/blob/main/docs/runbooks/stand-up-a-new-server.md) |
 | Box lost, database corrupt, restore test | [restore-from-backup.md](https://github.com/MikeWills/VeOps/blob/main/docs/runbooks/restore-from-backup.md) |
-| Every integration suddenly fails to authenticate | [key-ring-problems.md](https://github.com/MikeWills/VeOps/blob/main/docs/runbooks/key-ring-problems.md) |
-| The background jobs have gone quiet | [worker-not-processing.md](https://github.com/MikeWills/VeOps/blob/main/docs/runbooks/worker-not-processing.md) |
 | Backfilling old closed sessions | [run-a-historical-import.md](https://github.com/MikeWills/VeOps/blob/main/docs/runbooks/run-a-historical-import.md) |
 
-The full index, and the four warnings worth reading before you need any of them, is
+Those are procedures you set out to do. When something has instead gone wrong — integrations failing
+to authenticate, background jobs gone quiet — start from
+**[Something is wrong](Something-is-wrong)**, which is arranged by symptom.
+
+The full runbook index, and the four warnings worth reading before you need any of them, is
 [docs/runbooks](https://github.com/MikeWills/VeOps/blob/main/docs/runbooks/README.md).
 
 ## The three that will actually bite you
