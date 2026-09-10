@@ -1,6 +1,7 @@
 ### VE Ops
 
 - [Start here](Home)
+- [Your first session](Your-first-session)
 
 **Role guides**
 
@@ -13,6 +14,7 @@
 
 **Reference**
 
+- [Something is wrong](Something-is-wrong)
 - [Tasks](Tasks)
 - [Roles and permissions](Roles-and-Permissions)
 - [Glossary](Glossary)
