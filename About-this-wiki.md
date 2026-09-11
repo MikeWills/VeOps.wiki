@@ -46,11 +46,11 @@ gets asked. [Tasks](Tasks) tracks which exist.
 - **Hyphens become spaces** in the page title. `Guide-Team-Admin.md` shows up as *Guide Team Admin*.
 - **`README.md` is the landing page.** It is published as `Home`, and it is also what github.com
   renders when somebody browses `docs/wiki/` — one file, right in both places.
-- **Link to a sibling page with `.md`**: `[Team Admin](Guide-Team-Admin)`. The link works while
+- **Link to a sibling page with `.md`**: `[Team Admin](Guide-Team-Admin.md)`. The link works while
   browsing the repository, and the build strips the extension for the wiki.
-- **Link into the rest of `/docs` with `../`**: `[deploy](https://github.com/MikeWills/VeOps/blob/main/docs/runbooks/deploy-a-release.md)`. The
+- **Link into the rest of `/docs` with `../`**: `[deploy](../runbooks/deploy-a-release.md)`. The
   wiki is a different repository and cannot follow that, so the build turns it into an absolute URL.
-- **Screenshots go in `images/`** and are written `![alt text](https://raw.githubusercontent.com/wiki/MikeWills/VeOps/images/name.png)`. The build copies
+- **Screenshots go in `images/`** and are written `![alt text](images/name.png)`. The build copies
   them into the wiki and repoints the link at the wiki's own raw host. See
   [`images/README.md`](https://github.com/MikeWills/VeOps/blob/main/docs/wiki/images/README.md) —
   it has the one rule that matters, which is never to screenshot real candidate data.

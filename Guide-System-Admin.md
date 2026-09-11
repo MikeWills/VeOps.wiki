@@ -58,5 +58,5 @@ The full runbook index, and the four warnings worth reading before you need any 
 
 - [Team Admin](Guide-Team-Admin)
 - [Roles and permissions](Roles-and-Permissions)
-- [`docs/deployment.md`](https://github.com/MikeWills/VeOps/blob/main/docs/deployment.md) and
-  [`docs/configuration.md`](https://github.com/MikeWills/VeOps/blob/main/docs/configuration.md)
+- [`docs/deployment.md`](../deployment.md) and
+  [`docs/configuration.md`](../configuration.md)

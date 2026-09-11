@@ -144,6 +144,6 @@ them.
 
 This page is the user-facing statement of the rules. The rules themselves live in
 `RoleGroups`, `SessionAccessScope` and `AdminAccessScope` in the code, and the reasoning behind them
-is in [`docs/admin-auth.md`](https://github.com/MikeWills/VeOps/blob/main/docs/admin-auth.md).
+is in [`docs/admin-auth.md`](../admin-auth.md).
 **If this page and the app disagree, the app is right and this page is a bug** — please
 [file it](https://github.com/MikeWills/VeOps/issues).
