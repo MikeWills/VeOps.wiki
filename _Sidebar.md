@@ -19,3 +19,4 @@
 - [Roles and permissions](Roles-and-Permissions)
 - [Glossary](Glossary)
 - [About this wiki](About-this-wiki)
+- [Invite-VEs-to-a-session](Invite-VEs-to-a-session)
